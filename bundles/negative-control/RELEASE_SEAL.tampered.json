@@ -1,0 +1,39 @@
+{
+  "schema": "supranon.release-seal.v2",
+  "version": "2.3.0",
+  "sealed_utc": "2026-11-29T03:36:18Z",
+  "bpf_lsm_hooks": 27,
+  "bpf_maps": 11,
+  "unified_receipt_schema": "supranon.receipt.v2",
+  "qualification": {
+    "kernel_verifier": "PASS (6.18.58.1-microsoft-standard-WSL2, 27/27 hooks)",
+    "ledger_v2_strict": "PASS (11 STRICT tables)",
+    "tier2_ipc_and_conserved_spend": "PASS (AF_UNIX SO_PEERCRED + 5-state lost-ACK lock)",
+    "unified_2tier_e2e": "PASS (10-receipt lifecycle)",
+    "linux_rust_cross_verify_and_tamper": "PASS (5/5 vectors)",
+    "live_glassroom_wal_tailing": "PASS (Landlock ABI 7, ~29ms boot, ~5-8 MiB RSS)",
+    "win64_cross_verify": "PASS ({\"receipts\":4,\"verified\":true})"
+  },
+  "artifacts": {
+    "qualification-v2-chain.json": z
+      "bytes": 10061,
+      "sha256": "798093cffb040ae2ab19bbeecb7395116ac21248259bda96dc053440ba0180ab"
+    },
+    "supranon-core-v2.3.0-linux-x86_64.tar.gz": {
+      "bytes": 3885165,
+      "sha256": "7eee96a35d5d09f09701e4c08f07684f70759fe39a600981de2c37c8cba6297a"
+    },
+    "supranon-core-v2.3.0-win64.zip": {
+      "bytes": 3619322,
+      "sha256": "e473804e861f53790b2c6bf6d73a848081c1faf7d979801b858507663d176e60"
+    },
+    "supranon-runtime-pack-v2.3.0-linux-x86_64.tar.gz": {
+      "bytes": 1101125,
+      "sha256": "a623da5cd7063e7732f54fdd090696164f67ed8f70af37aa460e5ad180a07bb9"
+    },
+    "Supranon-v2.3.0-ColdRoom-Verifier.zip": {
+      "bytes": 2992,
+      "sha256": "03d119a69dbf7c31ad3ff2454b40ad58f815490df0b809691f38b32deb4ca274"
+    }
+  }
+}

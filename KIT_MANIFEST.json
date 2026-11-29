@@ -1,0 +1,23 @@
+{
+  "files": {
+    "bundles/negative-control/NEGATIVE_CONTROL_RESULTS.json": "e614500d9c5c6cf75ba669dd90172fd8931b3623563450ec7e0d072b9c988391",
+    "bundles/negative-control/RELEASE_SEAL.tampered.json": "4edb886d3faf95a877c0c71875c3e7eb126f132af5dbb75543b8917d0f1a2df7",
+    "bundles/public-chain/qualification-v2-chain.json": "798093cffb040ae2ab19bbeecb7395116ac21248259bda96dc053440ba0180ab",
+    "harnesses/01_release_envelope_ed25519.py": "390fa61b35836004bd1d42ab69c27e7ede8ffb670fada580eba0b96d62a5be66",
+    "harnesses/02_coldroom_single_bit_tamper.py": "af09ca8cd0c1c1822bdffb9ab4e28281fbd755b02c38089af6ea628e6c546bd0",
+    "harnesses/03_coldroom_unlisted_and_wrong_key.py": "bd0b052943f10d51bdde01bd4b98115c78f1759c455c053bea74d90042e27a70",
+    "harnesses/04_receipt_v2_chain_tamper.py": "d5d6e8361233f5c8e35708c5ddb1dd8cb126f4247e16c20c8baa8da55e736c8e",
+    "harnesses/05_server_and_runner_fail_closed.py": "0129a51d4334b853980a9bab36765d6e78a0dabd805cd78ea92114cafa6f5d51",
+    "harnesses/06_ledger_v2_conserved_spend_invariants.py": "80f0bf95dfe156112af58bad607adccd8508bb98a89275539226f45ec7b27be0",
+    "harnesses/07_bpf_lsm_27hook_elf_audit.py": "2b4b84f17d94ca00860a3305a58ac357012a8baebe3adf0da696e971357f65d2",
+    "harnesses/08_tier2_ipc_boundary_and_fail_closed.py": "f3303fc945bf0474ee77f2c05a099a267a31a518f6e290f3788c6c2573b4869d",
+    "pins/release-authority-ed25519-2026.pub": "465e04da52bde3ca4af40a97c527c519b44e5ba10d513e13b16f769f6ab443e3",
+    "pins/release-authority-ed25519-2026.pub.sha256": "395253690400ba277ebaa6f0d3c0f42beaa3194b254a6d7e2e033dc993e76da0",
+    "pins/SHA256SUMS.txt": "d901fba6fcde8d12124aab5391f86042f347c2f446dc524753804efdc24149e4",
+    "pins/SIGNED_RELEASE_SHA256SUMS.json": "a7f2532a16cbac4e85d4641baa9217a4f8ec25ff778efc3b16eeeb69b2d62ca7",
+    "pins/SIGNED_RELEASE_SHA256SUMS.json.sig": "668fd13ad4f8c649090893dbf62cf955883a0abd7aef98a3c1a1c5d32f6723c2",
+    "README.md": "949796d77dd0f69e54ab03cbc63a67650715ed200d2d1359d11b44120f49107e",
+    "RELEASE_PINS.json": "0dcd7a827723219f550868b8f971b68e5d71fe06ea44cb51e1a29f6949eb629f",
+    "verify_kit.py": "bf1bfbba2b1c044d9ecb233f2a6a1db49878f4b1944ffc452369b28d391ad0f8"
+  }
+}
