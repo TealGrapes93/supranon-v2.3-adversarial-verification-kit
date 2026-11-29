@@ -1,7 +1,7 @@
 {
   "files": {
-    "bundles/negative-control/NEGATIVE_CONTROL_RESULTS.json": "ec21538fad3550eb820a2acef1dfc7b0b21172e6104d27b58de7ff1660668c7e",
-    "bundles/negative-control/RELEASE_SEAL.tampered.json": "8b7341e91902839809b3cc8cf23504fe23e56267e81d15a5b053ed8333ea922a",
+    "bundles/negative-control/NEGATIVE_CONTROL_RESULTS.json": "b07e1c2f0a852364d29b1676cdab0820ba7af66a13091956c20ddf2bc1d742b7",
+    "bundles/negative-control/RELEASE_SEAL.tampered.json": "d1b4fc2d8e6e490d1dc6f4f741fb3aabd47ad26c472251f5718b5fc1d5494a87",
     "bundles/public-chain/qualification-v2-chain.json": "798093cffb040ae2ab19bbeecb7395116ac21248259bda96dc053440ba0180ab",
     "harnesses/01_release_envelope_ed25519.py": "390fa61b35836004bd1d42ab69c27e7ede8ffb670fada580eba0b96d62a5be66",
     "harnesses/02_coldroom_single_bit_tamper.py": "af09ca8cd0c1c1822bdffb9ab4e28281fbd755b02c38089af6ea628e6c546bd0",
@@ -11,13 +11,14 @@
     "harnesses/06_ledger_v2_conserved_spend_invariants.py": "80f0bf95dfe156112af58bad607adccd8508bb98a89275539226f45ec7b27be0",
     "harnesses/07_bpf_lsm_27hook_elf_audit.py": "2b4b84f17d94ca00860a3305a58ac357012a8baebe3adf0da696e971357f65d2",
     "harnesses/08_tier2_ipc_boundary_and_fail_closed.py": "f3303fc945bf0474ee77f2c05a099a267a31a518f6e290f3788c6c2573b4869d",
+    "harnesses/09_desktop_glassroom_fail_closed_and_ui.py": "fa8cfcea218e80f79e234f4fb5b10931f68e80024d286bc083ca5ba4bdcdf4cc",
     "pins/release-authority-ed25519-2026.pub": "465e04da52bde3ca4af40a97c527c519b44e5ba10d513e13b16f769f6ab443e3",
     "pins/release-authority-ed25519-2026.pub.sha256": "395253690400ba277ebaa6f0d3c0f42beaa3194b254a6d7e2e033dc993e76da0",
-    "pins/SHA256SUMS.txt": "62886a5114e48a3457f71a667e3f58a50abadd96bc22de68a0b81a77661eb829",
-    "pins/SIGNED_RELEASE_SHA256SUMS.json": "7c79763a4c03b485dab073de5ff2bf2cfda2074a88dd5c60926150071de23a84",
-    "pins/SIGNED_RELEASE_SHA256SUMS.json.sig": "deaae974a3eb56cdb5dba69d430277de8a979964e28455ddf1081c4718734627",
-    "README.md": "949796d77dd0f69e54ab03cbc63a67650715ed200d2d1359d11b44120f49107e",
-    "RELEASE_PINS.json": "31ad5e89f850d0aec9ce84f7cce923d6b39902c1e694b40212dd0340daa1e113",
+    "pins/SHA256SUMS.txt": "97c998321ffefaa7088145947e78672e638a61335df6f22e3f62be8f994cfc5a",
+    "pins/SIGNED_RELEASE_SHA256SUMS.json": "d3077f59a586631e79d8906a2026ff62f3347ee4ad328e5e7968ad1b5930e569",
+    "pins/SIGNED_RELEASE_SHA256SUMS.json.sig": "6280f0c2828cd38544d9e0df3e8588ae959f859228136ecb92a5c5d88cd0192a",
+    "README.md": "4dfcc296d41d17472fb4bd965a05ab20f9a17aac2144b23e37c4e826223307a5",
+    "RELEASE_PINS.json": "eb2af6593cd841ff07d5f7e114e4f128b3347dff07d7bdab62de01d90e05315b",
     "verify_kit.py": "bf1bfbba2b1c044d9ecb233f2a6a1db49878f4b1944ffc452369b28d391ad0f8"
   }
 }

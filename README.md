@@ -23,3 +23,4 @@ python3 harnesses/01_release_envelope_ed25519.py
 6. `06_ledger_v2_conserved_spend_invariants.py` - SQLite STRICT + CHECK constraints on conserved_spends lost-ACK lock, double-spend, tier2_escalations, budgets & audit errors
 7. `07_bpf_lsm_27hook_elf_audit.py` - Pure-Python ELF64 / CO-RE .BTF audit confirming all 27 lsm/* hooks in supranon_lsm.bpf.o
 8. `08_tier2_ipc_boundary_and_fail_closed.py` - tier2-delta-ipc.v1.json schema lock + live hostile AF_UNIX timeout/EOF/undeclared-field fail-closed checks
+9. `09_desktop_glassroom_fail_closed_and_ui.py` - Win64/Linux core archive SHA256SUMS + server/desktop parity, embedded V2.3 UI marker & native supranon-desktop fail-closed exit 125 checks

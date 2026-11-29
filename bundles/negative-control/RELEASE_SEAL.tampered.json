@@ -1,7 +1,7 @@
 {
   "schema": "supranon.release-seal.v2",
   "version": "2.3.0",
-  "sealed_utc": "2026-11-29T05:03:30Z",
+  "sealed_utc": "2026-11-29T05:17:31Z",
   "bpf_lsm_hooks": 27,
   "bpf_maps": 11,
   "unified_receipt_schema": "supranon.receipt.v2",
@@ -22,12 +22,12 @@
       "sha256": "798093cffb040ae2ab19bbeecb7395116ac21248259bda96dc053440ba0180ab"
     },
     "supranon-core-v2.3.0-linux-x86_64.tar.gz": {
-      "bytes": 9568002,
-      "sha256": "dc77d37fc2f0b1bd17a437e22932cccdcdf46b7aa493b1b04ac9ac1511f05e07"
+      "bytes": 9568090,
+      "sha256": "3c89f065452b5aada0d4a3a5672b5ccb4b71353a92d54d4f35ccffb77042ee8f"
     },
     "supranon-core-v2.3.0-win64.zip": {
-      "bytes": 9125446,
-      "sha256": "aa15d09452cc067d7025f0bce5f272ea5c73bfa385c76824b10785624052ada7"
+      "bytes": 9125524,
+      "sha256": "334fc939381731802b4a1ee723381d90677b3084c8dab4bb9d7ece4e27e13b84"
     },
     "supranon-runtime-pack-v2.3.0-linux-x86_64.tar.gz": {
       "bytes": 1101125,
