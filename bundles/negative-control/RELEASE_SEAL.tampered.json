@@ -1,8 +1,8 @@
 {
   "schema": "supranon.release-seal.v2",
   "version": "2.3.0",
-  "sealed_utc": "2026-11-29T05:17:31Z",
-  "bpf_lsm_hooks": 27,
+  "sealed_utc": "2026-11-29T06:04:58Z",
+  "bpf_lsm_hooks": 26,
   "bpf_maps": 11,
   "unified_receipt_schema": "supranon.receipt.v2",
   "qualification": {
@@ -14,7 +14,9 @@
     "live_glassroom_wal_tailing": "PASS (Landlock ABI 7, ~29ms boot, ~5-8 MiB RSS)",
     "win64_cross_verify": "PASS ({\"receipts\":4,\"verified\":true})",
     "desktop_glassroom_win64": "PASS (Tauri 2.0 WebView2 147.x, V2.3 UI, CSP/Host/CSRF guards, WM_CLOSE exit=0, bad-config exit=125)",
-    "desktop_glassroom_linux": "PASS (Taurh 2.0 Linux x86_64 release binary, bad-config fail-closed exit=125)"
+    "desktop_glassroom_linux": "PASS (Tauri 2.0 Linux x86_64 release binary, bad-config fail-closed exit=125)",
+    "win64_wsl2_bridge_e2e": "PASS (sealed Win64 server+desktop <-> WSL2 HMAC-SHA256 bridge, head_seq=4, 4/4 negative controls)",
+    "research_pack_attachment_api_v1": "PASS (v2.3.0 Core <-> 2.2.0 Research Pack 15,805-file PackHost + mutual HMAC + 8/8 negative controls)"
   },
   "artifacts": {
     "qualification-v2-chain.json": {
@@ -22,16 +24,16 @@
       "sha256": "798093cffb040ae2ab19bbeecb7395116ac21248259bda96dc053440ba0180ab"
     },
     "supranon-core-v2.3.0-linux-x86_64.tar.gz": {
-      "bytes": 9568090,
-      "sha256": "3c89f065452b5aada0d4a3a5672b5ccb4b71353a92d54d4f35ccffb77042ee8f"
+      "bytes": 9563408,
+      "sha256": "076ad4934cf722abcdde1d2f31538db9cdd6edc684336812bd99ed4a0f6a468f"
     },
     "supranon-core-v2.3.0-win64.zip": {
-      "bytes": 9125524,
-      "sha256": "334fc939381731802b4a1ee723381d90677b3084c8dab4bb9d7ece4e27e13b84"
+      "bytes": 9123040,
+      "sha256": "03bfa422c39266441751a7dae6ad97f4b600391b795e9febc44f7a038e4d0aea"
     },
     "supranon-runtime-pack-v2.3.0-linux-x86_64.tar.gz": {
-      "bytes": 1101125,
-      "sha256": "a623da5cd7063e7732f54fdd090696164f67ed8f70af37aa460e5ad180a07bb9"
+      "bytes": 1093015,
+      "sha256": "1e3b285b672799296f46dec984bd0069d71d105deb89d1ec52c7943a1e851aac"
     },
     "Supranon-v2.3.0-ColdRoom-Verifier.zip": {
       "bytes": 2992,
