@@ -2,7 +2,7 @@
   "schema": "supranon.negative-control.v2",
   "version": "2.3.0",
   "authority_sha256": "465e04da52bde3ca4af40a97c527c519b44e5ba10d513e13b16f769f6ab443e3",
-  "signed_index_sha256": "a7f2532a16cbac4e85d4641baa9217a4f8ec25ff778efc3b16eeeb69b2d62ca7",
+  "signed_index_sha256": "7c79763a4c03b485dab073de5ff2bf2cfda2074a88dd5c60926150071de23a84",
   "controls": [
     {
       "control": "clean_release",

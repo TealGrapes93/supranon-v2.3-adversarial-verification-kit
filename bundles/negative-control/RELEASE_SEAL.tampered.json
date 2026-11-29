@@ -1,7 +1,7 @@
 {
   "schema": "supranon.release-seal.v2",
   "version": "2.3.0",
-  "sealed_utc": "2026-11-29T03:36:18Z",
+  "sealed_utc": "2026-11-29T05:03:30Z",
   "bpf_lsm_hooks": 27,
   "bpf_maps": 11,
   "unified_receipt_schema": "supranon.receipt.v2",
@@ -12,20 +12,22 @@
     "unified_2tier_e2e": "PASS (10-receipt lifecycle)",
     "linux_rust_cross_verify_and_tamper": "PASS (5/5 vectors)",
     "live_glassroom_wal_tailing": "PASS (Landlock ABI 7, ~29ms boot, ~5-8 MiB RSS)",
-    "win64_cross_verify": "PASS ({\"receipts\":4,\"verified\":true})"
+    "win64_cross_verify": "PASS ({\"receipts\":4,\"verified\":true})",
+    "desktop_glassroom_win64": "PASS (Tauri 2.0 WebView2 147.x, V2.3 UI, CSP/Host/CSRF guards, WM_CLOSE exit=0, bad-config exit=125)",
+    "desktop_glassroom_linux": "PASS (Taurh 2.0 Linux x86_64 release binary, bad-config fail-closed exit=125)"
   },
   "artifacts": {
-    "qualification-v2-chain.json": z
+    "qualification-v2-chain.json": {
       "bytes": 10061,
       "sha256": "798093cffb040ae2ab19bbeecb7395116ac21248259bda96dc053440ba0180ab"
     },
     "supranon-core-v2.3.0-linux-x86_64.tar.gz": {
-      "bytes": 3885165,
-      "sha256": "7eee96a35d5d09f09701e4c08f07684f70759fe39a600981de2c37c8cba6297a"
+      "bytes": 9568002,
+      "sha256": "dc77d37fc2f0b1bd17a437e22932cccdcdf46b7aa493b1b04ac9ac1511f05e07"
     },
     "supranon-core-v2.3.0-win64.zip": {
-      "bytes": 3619322,
-      "sha256": "e473804e861f53790b2c6bf6d73a848081c1faf7d979801b858507663d176e60"
+      "bytes": 9125446,
+      "sha256": "aa15d09452cc067d7025f0bce5f272ea5c73bfa385c76824b10785624052ada7"
     },
     "supranon-runtime-pack-v2.3.0-linux-x86_64.tar.gz": {
       "bytes": 1101125,
