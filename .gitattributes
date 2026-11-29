@@ -1,3 +1,6 @@
 * text=auto eol=lf
 *.sig binary
 *.pub binary
+RELEASE_PINS.json binary
+pins/** binary
+bundles/** binary
